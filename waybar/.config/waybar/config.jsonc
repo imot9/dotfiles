@@ -1,0 +1,24 @@
+{
+  // General Settings
+  "layer": "bottom",
+  "margin-top": 14,
+  "margin-bottom": 0,
+  "margin-left": 20,
+  "margin-right": 20,    
+  "spacing": 0,
+
+  "modules-left": [
+    "hyprland/workspaces",
+  ],
+  "modules-center": [
+    "clock",
+  ],
+  "modules-right": [
+    "custom/updates",
+    "group/status",
+    "custom/menu",
+  ],
+
+  // Modules
+  "include" : ["~/.config/waybar/modules.json"] 
+}
